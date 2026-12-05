@@ -1,0 +1,90 @@
+pet-spect-quantification-engine Non-Commercial Research & Personal Use License (NC-RPU-1.0)
+
+Copyright (c) 2026 Sobhan Shahbazi & pet-spect-quantification-engine Contributors.
+All rights reserved.
+
+================================================================================
+1. PERMITTED USES (NON-COMMERCIAL RESEARCH & PERSONAL USE ONLY)
+================================================================================
+
+Subject to the terms and conditions of this License, permission is hereby
+granted, free of charge, to any individual or non-commercial academic,
+scientific, or educational institution to use, copy, modify, study, and
+redistribute this software and its associated documentation, digital reference
+objects, and scripts (collectively, the "Software") SOLELY for:
+
+  (a) Non-Commercial Academic & Scientific Research: method development,
+      phantom benchmarking, peer-reviewed academic publications, theses,
+      educational coursework, and non-profit scientific research; and
+  (b) Personal Non-Commercial Use: private, non-revenue-generating study,
+      experimentation, and learning by an individual.
+
+================================================================================
+2. MANDATORY CITATION & ATTRIBUTION REQUIREMENT
+================================================================================
+
+Any scientific publication, preprint, presentation, poster, thesis, benchmark,
+dataset, or derivative research work that uses, evaluates, adapts, or builds
+upon the Software MUST:
+
+  (a) Retain this copyright notice, this License text, and the Medical Device
+      Disclaimer in all copies or substantial portions of the Software; and
+  (b) Prominently cite the Software using the bibliographic metadata provided
+      in `CITATION.cff` (including repository URL and version).
+
+================================================================================
+3. PROHIBITION OF COMMERCIAL USE
+================================================================================
+
+COMMERCIAL USE IS STRICTLY PROHIBITED WITHOUT A SEPARATE WRITTEN COMMERCIAL
+LICENSE FROM THE COPYRIGHT HOLDER.
+
+"Commercial Use" includes, without limitation:
+  (a) Selling, licensing, sublicensing, or redistributing the Software or any
+      derivative work for monetary compensation or commercial advantage;
+  (b) Integrating, bundling, or embedding the Software into any commercial
+      product, medical workstation, PACS/RIS, treatment planning system,
+      cloud platform, SaaS/API service, or paid consulting deliverable;
+  (c) Using the Software inside any for-profit corporation, commercial
+      Contract Research Organization (CRO), pharmaceutical sponsor, or
+      commercial clinical imaging service for commercial R&D, paid trial
+      adjudication, or billable clinical operations; or
+  (d) Offering hosted, managed, or MCP-based commercial services powered by
+      the Software.
+
+For commercial licensing inquiries, contact the copyright holder directly via
+the repository owner (`https://github.com/callmesobhan/pet-spect-quantification-engine`).
+
+================================================================================
+4. THIRD-PARTY COMPONENTS
+================================================================================
+
+Third-party sample files staged under `data/sample_nema_dro/` (such as the
+bundled `pydicom` public CT test sample) remain governed by their respective
+upstream open-source licenses as documented verbatim in
+`data/sample_nema_dro/LICENSE` and `data/sample_nema_dro/ATTRIBUTION.md`.
+
+================================================================================
+5. LEGAL NOTICE — RESEARCH SOFTWARE — NOT A MEDICAL DEVICE
+================================================================================
+
+This Software is provided strictly for scientific research, method development,
+phantom benchmarking, and educational exploration in nuclear medicine physics.
+It is NOT cleared, approved, or certified by the FDA, EMA, CE-MDR, or any
+regulatory authority as a medical device or clinical decision support tool. It
+MUST NOT be used for clinical diagnosis, patient staging, treatment planning,
+therapeutic dosimetry prescription, or clinical trial primary endpoint
+adjudication without independent regulatory validation and qualified medical
+physicist supervision.
+
+================================================================================
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR CLINICAL ACCURACY. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.

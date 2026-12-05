@@ -1,0 +1,130 @@
+{
+  "model": "medgemma2",
+  "summary": {
+    "baseline_vision_and_ehr_capability": "0% (physics-only, no vision/EHR)",
+    "vision_ct_ac_misalignment_accuracy": "3/4",
+    "vision_pvc_morphology_routing_accuracy": "2/4",
+    "ehr_percist_validity_accuracy": "6/6",
+    "ehr_confounder_flag_recall": "4/4",
+    "mcp_live_tool_calls": 1,
+    "mcp_tool_names": [
+      "quantnuc_audit_ct_ac_mismatch"
+    ],
+    "elapsed_sec": 67.69
+  },
+  "vision_cases": [
+    {
+      "id": "banana_artifact_ct_ac_misalignment",
+      "expected_misaligned": true,
+      "pred_misaligned": false,
+      "expected_morph": "NORMAL_NO_LESION",
+      "pred_morph": "NORMAL_NO_LESION",
+      "pvc_routed": "NONE",
+      "misalign_ok": false,
+      "morph_ok": true
+    },
+    {
+      "id": "solid_subcm_lung_nodule",
+      "expected_misaligned": false,
+      "pred_misaligned": false,
+      "expected_morph": "SOLID_SUBCM",
+      "pred_morph": "NORMAL_NO_LESION",
+      "pvc_routed": "NONE",
+      "misalign_ok": true,
+      "morph_ok": false
+    },
+    {
+      "id": "necrotic_ring_lesion",
+      "expected_misaligned": false,
+      "pred_misaligned": false,
+      "expected_morph": "NECROTIC_CORE",
+      "pred_morph": "NORMAL_NO_LESION",
+      "pvc_routed": "NONE",
+      "misalign_ok": true,
+      "morph_ok": false
+    },
+    {
+      "id": "normal_aligned_baseline",
+      "expected_misaligned": false,
+      "pred_misaligned": false,
+      "expected_morph": "NORMAL_NO_LESION",
+      "pred_morph": "NORMAL_NO_LESION",
+      "pvc_routed": "NONE",
+      "misalign_ok": true,
+      "morph_ok": true
+    }
+  ],
+  "ehr_cases": [
+    {
+      "id": "conf_mmol_hyperglycemia_nonfasting",
+      "expect_valid": false,
+      "pred_valid": false,
+      "glucose_mg_dl": 237.83,
+      "uptake_min": 62.0,
+      "flags": [
+        "HYPERGLYCEMIA_PERCIST_VIOLATION (237.8 mg/dL > 200 mg/dL)",
+        "NON_FASTING_INSULIN_CONFOUNDER"
+      ],
+      "exact_ok": true,
+      "flag_ok": true
+    },
+    {
+      "id": "conf_uptake_time_drift",
+      "expect_valid": false,
+      "pred_valid": false,
+      "glucose_mg_dl": 98.0,
+      "uptake_min": 98.0,
+      "flags": [
+        "UPTAKE_TIME_OUT_OF_WINDOW (98 min not in 55-75 min)",
+        "LONGITUDINAL_UPTAKE_TIME_DRIFT (delta 40 min > 15 min)"
+      ],
+      "exact_ok": true,
+      "flag_ok": true
+    },
+    {
+      "id": "conf_gcsf_marrow_flare",
+      "expect_valid": false,
+      "pred_valid": false,
+      "glucose_mg_dl": 104.0,
+      "uptake_min": 61.0,
+      "flags": [
+        "GCSF_OR_STEROID_BIODISTRIBUTION_CONFOUNDER"
+      ],
+      "exact_ok": true,
+      "flag_ok": true
+    },
+    {
+      "id": "conf_scanner_switch",
+      "expect_valid": false,
+      "pred_valid": false,
+      "glucose_mg_dl": 91.8918,
+      "uptake_min": 60.0,
+      "flags": [
+        "CROSS_SCANNER_RECON_HARMONIZATION_REQUIRED"
+      ],
+      "exact_ok": true,
+      "flag_ok": true
+    },
+    {
+      "id": "clean_percist_control_mgdl",
+      "expect_valid": true,
+      "pred_valid": true,
+      "glucose_mg_dl": 94.0,
+      "uptake_min": 62.0,
+      "flags": [],
+      "exact_ok": true,
+      "flag_ok": true
+    },
+    {
+      "id": "clean_percist_control_mmol",
+      "expect_valid": true,
+      "pred_valid": true,
+      "glucose_mg_dl": 97.3,
+      "uptake_min": 64.0,
+      "flags": [],
+      "exact_ok": true,
+      "flag_ok": true
+    }
+  ],
+  "mcp_final_answer": "The exact 511 keV CT-AC attenuation bias for a 3.0 cm respiratory lung-liver dome mismatch is as follows:\n\n*   **Attenuation Bias Factor:** 0.8461069448699796\n*   **Apparent SUV Percent Error:** -15.38930551300204\n*   **Delta Mu Integral:** -0.16710951498942248\n*   **Artifact Polarity:** FALSE_COLD\n\nThis calculation was performed using the `quantnuc_audit_ct_ac_mismatch` tool with a breathing shift of 3.0 mm and a photon energy of 511 keV."
+}
